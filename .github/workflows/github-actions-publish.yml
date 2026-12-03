@@ -29,7 +29,7 @@ jobs:
   # root and attaches the zip. Exactly ONE call per tag may set
   # create-github-release: true.
   sdk:
-    uses: netresearch/.github/.github/workflows/node-release.yml@main
+    uses: lufox-digital/.github/.github/workflows/node-release.yml@main
     permissions:
       contents: write
       id-token: write
@@ -61,7 +61,7 @@ jobs:
       NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   library:
-    uses: netresearch/.github/.github/workflows/node-release.yml@main
+    uses: lufox-digital/.github/.github/workflows/node-release.yml@main
     permissions:
       contents: write
       id-token: write
